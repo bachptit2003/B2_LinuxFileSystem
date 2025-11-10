@@ -2,7 +2,7 @@
 
 A simple Linux command-line tool written in C to display file information using `lstat()`.
 
-## Biên 
+## Biên dịch
 ```bash
 gcc filestat.c -o filestat
 ./filestat /etc/passwd
